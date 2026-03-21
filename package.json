@@ -1,0 +1,9 @@
+{
+  "name": "opencli-plugin-hot-digest",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "OpenCLI plugin: Cross-platform trending aggregator",
+  "peerDependencies": {
+    "@jackwener/opencli": ">=1.0.0"
+  }
+}
