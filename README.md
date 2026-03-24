@@ -1,5 +1,7 @@
 # opencli-plugin-hot-digest
 
+[![Mentioned in Awesome OpenCLI](https://awesome.re/mentioned-badge.svg)](https://github.com/Alpha-Innovation-Labs/awesome-opencli)
+
 > 🔌 An [OpenCLI](https://github.com/jackwener/opencli) plugin — Aggregate trending/hot content across platforms into a single view.
 
 ## Install
